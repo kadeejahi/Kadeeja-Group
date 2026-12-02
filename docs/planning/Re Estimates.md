@@ -22,54 +22,66 @@
  ᯓ★-If tasks are taking much longer or shorter than expected, the team should update the estimate based on performance.
 
 **New risks or technical issues are discovered**
-ᯓ★-Finding obstacles we weren't aware of the fact they'd possibly arise, integration problems, or dependencies that can impact timelines and require a revised estimate.
+ᯓ★-Finding obstacles we weren't aware of the fact they'd possibly arise, integration problems, or dependencies that can impact timelines and require a revised estimate
 
-Cycle 2 Re-Estimation and Maturity Backlog
+Cycle 2 Re-Estimation
 
-1. Cycle 1 Review
+Uncertainty and Re-Estimates
 
-The team will review the results of Cycle 1 to determine whether the original estimates were accurate. Completed tasks, unfinished work, unexpected challenges, and discovered risks will be considered when planning Cycle 2.
+What Uncertainty Is Highest?
 
-Cycle 1 Evidence:
+Project Timeline Estimates – The exact amount of time needed for some tasks is uncertain because unexpected challenges may come up during development.
 
-* Completed tasks: [List completed tasks]
-* Unfinished tasks: [List remaining tasks]
-* Challenges encountered: [Describe actual challenges]
-* Lessons learned: [Explain what the team learned]
+Some Complexities – Some tasks throughout the semester may be more difficult than originally expected, which could increase the amount of effort required.
 
-2. Revised Estimates
+Resource Availability – Team members may have other priorities or limited availability, which could affect the project’s progress.
 
-The team will adjust its estimates based on actual progress and remaining work.
+What Evidence Would Trigger Re-Estimation?
 
-Task	Current Status	Revised Estimate
-[Task 1]	[Status]	[Estimated effort]
-[Task 2]	[Status]	[Estimated effort]
-[Task 3]	[Status]	[Estimated effort]
+A Scope Change – If new requirements are added or existing requirements change significantly, the original estimate may no longer be accurate.
 
-3. Maturity Backlog
+Actual Progress Differs From the Plan – If tasks take much longer or shorter than expected, the team should update its estimates based on actual progress.
 
-The team will focus on improving the quality, reliability, testing, documentation, and overall readiness of the project.
+New Risks or Technical Issues Are Discovered – Finding unexpected obstacles, integration problems, or dependencies can affect the timeline and require a revised estimate.
 
-Potential improvement areas include:
+Cycle 2 Project Progress
 
-* Improving testing and validation.
-* Addressing known defects.
-* Improving project documentation.
-* Strengthening security and reliability.
-* Improving deployment and operational readiness.
+During the project demonstration, the team was able to demonstrate creating and displaying a student request in the CampusConnect application. However, the request does not currently get saved or sent to another person or reviewer.
 
-4. Expected Evidence of Improvement
+This shows that the request creation interface is working in the demonstration, but the complete request workflow is not finished.
 
-Each improvement should have evidence showing that the work was completed.
+Completed Demonstration Features
 
-Improvement	Expected Evidence	Owner
-Testing improvements	Test results and validation records	[Owner]
-Defect resolution	Updated defect review	[Owner]
-Documentation	Updated project documentation	[Owner]
-Operational readiness	Runbook and recovery instructions	Dathal
+* Users can build and create a request.
+* The created request can be displayed on the screen.
+* The team can demonstrate the request creation process.
 
-5. Deferred Work and Final Decisions
+Remaining Work
 
-Tasks that cannot reasonably be completed during Cycle 2 will be reviewed and documented. The team will explain why work was deferred, its remaining risks, and whether it should be addressed in a future release.
+* Implement the ability to save requests in the application.
+* Allow requests to be sent to the appropriate recipients.
+* Connect request creation to the reviewer workflow.
+* Allow reviewers to receive and manage submitted requests.
+* Test the complete request process.
+* Improve integration between project components.
 
-The final estimates will reflect the team’s actual progress, remaining workload, available resources, and identified risks.
+Revised Project Assessment
+
+The team has made progress on CampusConnect, but the demonstration revealed that important functionality is still incomplete. The project needs additional development to make requests save properly, reach the correct recipients, and become available for reviewers.
+
+The team should focus its remaining efforts on completing these features, testing the application, fixing technical issues, and improving the overall functionality before final submission.
+
+Cycle 2 Priorities
+
+1. Improve request creation and storage.
+2. Implement request submission and communication.
+3. Develop the reviewer request-management process.
+4. Test the application and fix issues.
+5. Prepare the application for the final demonstration.
+
+
+
+
+
+
+
