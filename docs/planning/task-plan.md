@@ -13,9 +13,9 @@ The task plan will be updated throughout developement as task are completed, cha
 
 | ID | Task |Primary Owner | Backup Owner | Dependencies | Status | Completion Evidence |
 |---|---|---|---|---|---|---|
-| T-01 | Create student request submission form/input | Kadeeja | Dean | None | Not Started | Request submission interface is implemented and available for testing |
-| T-02 | Add required request information fields | Dean | Edgar | T-01 | Not Started | All required fields are displayed correctly |
-| T-03 | Validate required request information | Sam | Camille | T-01, T-02 | Not Started | Invalid or incomplete requests are rejected during testing |
+| T-01 | Create student request submission form/input | Kadeeja | Dean | None | Complete | Request submission interface is implemented and available for testing |
+| T-02 | Add required request information fields | Dean | Edgar | T-01 | Complete | All required fields are displayed correctly |
+| T-03 | Validate required request information | Sam | Camille | T-01, T-02 | Complete | Invalid or incomplete requests are rejected during testing |
 | T-04 | Store submitted requests | Dathal | Kadeeja | T-02, T-03 | Not Started | A successfully submitted request can be retrieved |
 | T-05 | Confirm successful request submission | Edgar | Camille | T-04 | Not Started | Student receives confirmation after a valid submission |
 
