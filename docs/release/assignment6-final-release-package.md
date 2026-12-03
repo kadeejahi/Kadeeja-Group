@@ -22,23 +22,28 @@ The implementation currently demonstrates a student-facing form and a preview of
 
 | Deliverable | Repository location | Status / notes |
 |---|---|---|
-| Final release notes | [final-release-notes.md](final-release-notes.md) | Draft prepared; confirm final baseline and release approval |
-| Postmortem / Cycle 2 learning summary | [../operations/postmortem-cycle1.md](../operations/postmortem-cycle1.md) | Draft prepared; add actual retrospective and presentation feedback |
-| Assignment 6 final evidence README | [assignment6-final-release-package.md](assignment6-final-release-package.md) | This file |
-| Final release baseline | [A5 Cycle 1 release](https://github.com/kadeejahi/Kadeeja-Group/releases/tag/A5-cycle1-release) | Existing baseline only; create and verify A6 tag |
-| Changed files since A5 | [changed-files-since-a5.md](changed-files-since-a5.md) | **Not found** under this exact path; existing index is `changed-files-since-a4.md` |
-| Cycle 2 maturity target disposition | [task plan](../planning/task-plan.md), [risk register](../planning/risk-register.md) | Reconcile statuses; confirm formal target dispositions |
-| Final test evidence | [test evidence tracker](../../test-evidence/test-evidence-tracker.md), [T-01 test output](../../test-evidence/t01-test-results.txt) | T-01 evidence exists; full-system coverage remains incomplete |
-| CI/CD evidence | [CI evidence](../testing/ci-evidence.md), [CI workflow](../../.github/workflows/ci.yml) | Workflow configured; inspect final run logs and exact commit |
-| Defect review | [defect review](../quality/defect-review.md) | Current file is a placeholder; populate or explicitly state no reviewed defects |
-| Risk register / residual risks | [risk register](../planning/risk-register.md), [known limitations](known-limitations.md) | Existing artifacts; confirm owners and release acceptance |
-| Observability evidence | [observability directory](../observability/) | Review actual files; runtime evidence not established by the T-01 artifacts inspected |
-| Runbook / operational readiness | [runbook](../operations/runbook.md) | Current file is a placeholder; local run steps can be added, production operations not established |
-| Security / governance evidence | [security checklist](../security/security-governance-checklist.md), [permission boundaries](../security/permission-boundaries.md) | Current files are placeholders; authentication and authorization are not implemented in T-01 |
-| AI-use log and verification | [AI-use log](../ai/ai-use-log.md), [AI policy](../ai/ai-policy.md), [AI verification notes](../ai/ai-verification-notes.md) | Existing artifacts; update through final release and verify entries |
-| Traceability | [traceability summary](traceability-summary.md), [requirements traceability](../planning/traceability.md), [test tracker](../../test-evidence/test-evidence-tracker.md) | Existing records need final reconciliation |
-| Presentation materials | [PR #68 — presentation index](https://github.com/kadeejahi/Kadeeja-Group/pull/68), [PR #69 — demo script](https://github.com/kadeejahi/Kadeeja-Group/pull/69) | Both were open at review time; verify merge and final files |
+| Final release notes | [Final release notes](final-release-notes.md) | Created for Cycle 2; final release approval pending. |
+| Postmortem / Cycle 2 learning summary | [Postmortem](../operations/postmortem-cycle1.md) | Created for Cycle 2; documents lessons learned and improvements. |
+| Assignment 6 final evidence README | [Final evidence package](assignment6-final-release-package.md) | This file. |
+| Final release baseline | [GitHub Releases](https://github.com/kadeejahi/Kadeeja-Group/releases) | Final A6 release tag and commit pending confirmation. |
+| Changed files since A5 | [Changed-file summary](changed-files-since-a5.md) | Created for A6; pending merge. |
+| Cycle 2 re-estimation / maturity backlog | [Re-estimation](../planning/Re%20Estimates.md), [Task plan](../planning/task-plan.md), [Maturity index](cycle2-maturity-index.md) | Cycle 2 planning and maturity documentation; final integration pending. |
+| Final testing and validation evidence | [Test evidence tracker](../../test-evidence/test-evidence-tracker.md), [T-01 test results](../../test-evidence/t01-test-results.txt), [Automated tests](../../tests/test_student_request_form.py), [Test cases](../testing/test-cases.md) | Four T-01 tests passed; full-system testing remains incomplete. |
+| CI/CD final evidence | [CI evidence](../testing/ci-evidence.md), [CI workflow](../../.github/workflows/ci.yml), [GitHub Actions](https://github.com/kadeejahi/Kadeeja-Group/actions) | Updated Cycle 2 CI/CD evidence; four automated tests passed. Final baseline verification pending. |
+| Final defect review | [Defect review](../quality/defect-review.md), [Defect log](../quality/defect-log.md) | Defect log updated; final defect dispositions require confirmation. |
+| Final risk register / residual risks | [Risk register](../planning/risk-register.md), [Known limitations](known-limitations.md) | Updated residual risk documentation, mitigation effectiveness, and release limitations. Final risk acceptance pending. |
+| Observability evidence | [Observability plan](../observability/observability-plan.md), [Runtime evidence](../observability/runtime-evidence.md), [Metrics notes](../observability/metrics-notes.md) | Existing artifacts; final runtime evidence requires verification. |
+| Runbook / operational readiness | [Runbook](../operations/runbook.md) | Updated setup instructions, troubleshooting, recovery procedures, and operational limitations reported. |
+| Operational failure / recovery notes | [Incident response notes](../operations/incident-response-notes.md), [Runbook](../operations/runbook.md) | Existing artifacts; final failure and recovery evidence requires verification. |
+| Security / governance evidence | [Security checklist](../security/security-governance-checklist.md), [Permission boundaries](../security/permission-boundaries.md), [Data handling notes](../security/data-handling-notes.md) | Existing artifacts; final governance evidence requires verification. |
+| AI-use log and verification | [AI-use log](../ai/ai-use-log.md), [AI policy](../ai/ai-policy.md), [AI verification notes](../ai/ai-verification-notes.md) | Final AI-use entries and human verification require confirmation. |
+| Traceability update | [Traceability summary](traceability-summary.md), [Requirements traceability](../planning/traceability.md), [Test evidence tracker](../../test-evidence/test-evidence-tracker.md) | Existing traceability records; final reconciliation pending. |
+| Final workflow traceability evidence | [Workflow review](../reviews/workflow-review-traceability.md), [GitHub Issues](https://github.com/kadeejahi/Kadeeja-Group/issues), [Pull Requests](https://github.com/kadeejahi/Kadeeja-Group/pulls), [Commit History](https://github.com/kadeejahi/Kadeeja-Group/commits/main/) | Supports repository workflow and engineering traceability. |
+| Presentation materials | [Presentation index](presentation-index.md), [Demo script](demo-script.md), [PR #67 — UI screenshots](https://github.com/kadeejahi/Kadeeja-Group/pull/67) | Presentation and demonstration evidence; final integration pending. |
 
+**Integration Note:** Some artifact links reference files created or updated through separate Assignment 6 pull requests. These links may temporarily be unavailable until the corresponding changes are merged into the final release branch. All artifact links will require final verification against the approved release baseline.
+
+ 
 ## 4. Product and Implementation Evidence
 
 ### T-01 — Student Request Submission Form
@@ -78,6 +83,10 @@ These tests verify the form and preview path only. They do not establish persist
 - **Triggers:** pushes to `main`, pull requests targeting `main`, and manual workflow dispatch.
 - **Checks:** install dependencies, verify Python files exist, verify the tests directory exists, collect tests with pytest, and run pytest.
 
+- **Final CI/CD evidence:** [CI Evidence](../testing/ci-evidence.md)
+- **Workflow history:** [GitHub Actions](https://github.com/kadeejahi/Kadeeja-Group/actions)
+- **Latest verified PR:** [PR #75](https://github.com/kadeejahi/Kadeeja-Group/pull/75)
+
 ### Observed workflow history
 
 | Run | Date (UTC) | Event | Conclusion | Evidence |
@@ -103,10 +112,18 @@ Earlier CI evidence records a run that failed at the missing-Python-file check b
 | Risk register release-decision fields | [PR #60](https://github.com/kadeejahi/Kadeeja-Group/pull/60) | Residual exposure, acceptance authority, evidence, treatment, owner, and reconsideration trigger |
 | Architecture review updates | [PR #59](https://github.com/kadeejahi/Kadeeja-Group/pull/59) | Decision rationale, alternatives, tradeoffs, approval, and evidence expectations |
 | Changed-file index since A4 | [PR #65](https://github.com/kadeejahi/Kadeeja-Group/pull/65) | Documentation-change traceability for Assignment 5 |
-| Presentation index | [PR #68](https://github.com/kadeejahi/Kadeeja-Group/pull/68) | Open at review time; verify merge |
-| Demo script | [PR #69](https://github.com/kadeejahi/Kadeeja-Group/pull/69) | Open at review time; verify merge |
+| Presentation index | Presentation index, PR #68 | Organizes presentation materials and supporting evidence. || Demo script | [PR #69](https://github.com/kadeejahi/Kadeeja-Group/pull/69) | Open at review time; verify merge |
 | ADR decision validation | [PR #70](https://github.com/kadeejahi/Kadeeja-Group/pull/70) | Open at review time; verify merge |
-
+| Final CI/CD evidence | [CI evidence](../testing/ci-evidence.md) | Documents successful automated test execution, remaining warnings, and deferred automated checks. |
+| Final risk register | [Risk register](../planning/risk-register.md) | Documents residual risks, mitigation effectiveness, release acceptance, and follow-up responsibilities. |
+| Known limitations | [Known limitations](known-limitations.md) | Documents remaining implementation, testing, and release limitations. |
+| Changed-file summary since A5 | [Changed-file summary](changed-files-since-a5.md) | Consolidated record of Cycle 2 repository changes and team contributions. |
+| Cycle 2 maturity targets | [Maturity index](cycle2-maturity-index.md) | Documents Cycle 2 maturity targets, improvements, and supporting evidence. |
+| Operational readiness | [Runbook](../operations/runbook.md) | Documents application setup, troubleshooting, recovery procedures, and operational limitations. |
+| Defect tracking | [Defect log](../quality/defect-log.md) | Documents identified defects and resolution status. |
+| Cycle 2 learning summary | [Postmortem](../operations/postmortem-cycle1.md) | Documents lessons learned and improvements following Cycle 1. |
+| Final release documentation | [Final release notes](final-release-notes.md) | Documents Cycle 2 accomplishments and release status. |
+| Demo script | Demo script, PR #69 | Documents the demonstration sequence and supporting evidence. |
 ## 7. Risks, Limitations, and Operational Readiness
 
 ### Known limitations
@@ -120,10 +137,21 @@ Earlier CI evidence records a run that failed at the missing-Python-file check b
 
 See [known limitations](known-limitations.md) and [risk register](../planning/risk-register.md).
 
-### Operational and governance artifacts requiring completion
+### Operational and Governance Evidence
 
-The reviewed repository contains placeholder or incomplete files for the runbook, defect review, test cases, security governance checklist, and permission boundaries. Populate these with project-specific evidence or explicitly record why they are not applicable / deferred. Do not imply operational readiness from a file's existence alone.
+Cycle 2 operational and governance evidence is documented in the following repository artifacts:
 
+- [Operational runbook](../operations/runbook.md)
+- [Incident response notes](../operations/incident-response-notes.md)
+- [Observability plan](../observability/observability-plan.md)
+- [Runtime evidence](../observability/runtime-evidence.md)
+- [Defect review](../quality/defect-review.md)
+- [Defect log](../quality/defect-log.md)
+- [Security and governance checklist](../security/security-governance-checklist.md)
+- [Permission boundaries](../security/permission-boundaries.md)
+- [Data handling notes](../security/data-handling-notes.md)
+
+These artifacts support the final release assessment. Their existence does not independently establish production readiness. Final content verification, residual risk acceptance, and release baseline reconciliation remain necessary.
 ## 8. AI Accountability
 
 The repository contains:
