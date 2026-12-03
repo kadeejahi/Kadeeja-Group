@@ -28,7 +28,81 @@
 
 ## Release Decision Notes
 
-This section documents residual risks that may affect release decisions, including acceptance authority, supporting evidence, release limitations, and follow-up responsibilities.
+## Release Decision Notes — Cycle 2
+
+This section documents remaining risks at the end of Cycle 2, including mitigation effectiveness, residual exposure, release acceptance authority, supporting evidence, and follow-up responsibilities.
+
+### R-02 — Scope Expansion
+
+- **Status:** Monitoring
+- **Mitigation Effectiveness:** Partially effective. Integration with other university systems is explicitly excluded from the project scope.
+- **Residual Exposure:** Additional functionality or last-minute changes may exceed the team's remaining capacity.
+- **Evidence Reviewed:** `known-limitations.md` and the documented exclusion of external university system integration.
+- **Release Treatment:** Prioritize agreed release functionality and defer additional features.
+- **Follow-Up Owner:** Dean Ahmeti.
+- **Reconsideration Trigger:** New requirements or changes that exceed the agreed release scope.
+
+### R-04 — Integration Problems
+
+- **Status:** Monitoring
+- **Mitigation Effectiveness:** Partially demonstrated through successful CI execution and automated testing.
+- **Residual Exposure:** Integration issues may remain outside the current automated testing scope.
+- **Evidence Reviewed:** `ci-evidence.md`, CI Run #48, and PR #75.
+- **Release Treatment:** Review integration evidence before confirming final release readiness.
+- **Follow-Up Owner:** Kadeeja Labaran.
+- **Reconsideration Trigger:** Failed integration tests or functionality failures after merging changes.
+
+### R-08 — Technical Bugs
+
+- **Status:** Monitoring
+- **Mitigation Effectiveness:** Partially effective. Four automated tests passed, providing verification within the tested functionality.
+- **Residual Exposure:** Undetected defects may remain in functionality not covered by automated tests.
+- **Evidence Reviewed:** `ci-evidence.md` and CI Run #48.
+- **Release Treatment:** Review the defect log and document unresolved defects or limitations before release.
+- **Follow-Up Owner:** Camille Hart.
+- **Reconsideration Trigger:** Newly identified defects or failed automated tests.
+
+### R-11 — Incomplete Testing
+
+- **Status:** Open
+- **Mitigation Effectiveness:** Partially effective. The CI workflow now enforces test collection and execution, with four automated tests passing successfully.
+- **Residual Exposure:** Automated test coverage remains limited. Complete requirement verification, integration testing, and additional quality and security checks have not been confirmed.
+- **Evidence Reviewed:** `ci-evidence.md`, `.github/workflows/ci.yml`, and CI Run #48.
+- **Release Treatment:** Document testing limitations and verify remaining release-critical requirements.
+- **Follow-Up Owner:** Dathal Guzman.
+- **Reconsideration Trigger:** Failed tests, missing acceptance evidence, or changes to the final release baseline.
+
+### R-14 — Schedule Delays
+
+- **Status:** Open
+- **Mitigation Effectiveness:** Not fully verified. Additional automated quality and security checks were deferred due to time constraints.
+- **Residual Exposure:** Remaining implementation, verification, or documentation tasks may not be completed before the final release deadline.
+- **Evidence Reviewed:** `ci-evidence.md` and documented deferred checks.
+- **Release Treatment:** Prioritize release-critical tasks and document unfinished or deferred work.
+- **Follow-Up Owner:** Sam Stewart.
+- **Reconsideration Trigger:** Missed release milestones or incomplete release-critical deliverables.
+
+### R-15 — Requirement Compliance Risk
+
+- **Status:** Monitoring
+- **Mitigation Effectiveness:** Partially effective. Automated tests provide evidence supporting student request form functionality.
+- **Residual Exposure:** Completed functionality may not fully satisfy its original requirements or acceptance criteria.
+- **Evidence Reviewed:** `ci-evidence.md` and CI Run #48. Complete requirement-level acceptance evidence remains pending verification.
+- **Release Treatment:** Correct, limit, or defer functionality that does not satisfy its acceptance criteria. Any release with a known limitation requires documented approval.
+- **Follow-Up Owner:** Kadeeja Labaran.
+- **Reconsideration Trigger:** Failed acceptance tests, newly identified requirement gaps, or unresolved compliance concerns.
+
+## Final Residual Risk Acceptance
+
+The remaining open and monitored risks must be reviewed before final release approval. Successful CI execution supports release readiness within the verified testing scope but does not eliminate all remaining risks.
+
+- **Proposed Acceptance Authority:** Team Lead, subject to team confirmation.
+- **Approval Status:** Pending confirmation.
+- **Approval Date:** Pending.
+- **Approval Evidence:** Pending documented team release decision.
+- **Related Documentation:** `known-limitations.md`, `ci-evidence.md`, requirement traceability records, and the defect log.
+
+Risk owners remain responsible for monitoring their assigned risks and reporting findings that require reconsideration of the release decision.
 
 ### (Template)  R-XX - [Risk Title]
 

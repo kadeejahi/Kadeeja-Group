@@ -30,10 +30,10 @@ This will be used to record the known limitations and what CampusConnect will no
 - **Related Requirement:** REQ-001 — Student Request Submission.
 - **Related Test:** TEST-01 — Submit a request with all required information.
 - **Expected Result:** The request is created and associated with the submitting student.
-- **Current Status:** Not Verified — application functionality remains under development.
+- **Current Status:** Partially Verified — four automated student request form tests passed during CI Run #48. Complete request persistence and association with the submitting student remain unverified.
 - **Required Evidence:** Executed test result, tester, execution date, tested commit, actual outcome, and supporting logs or screenshots.
 - **Release Condition:** RR-01 remains unresolved until TEST-01 has been executed and the expected behavior is verified with inspectable evidence.
-- **Follow-Up:** TEST-01 once request submission is implemented and update the test evidence tracker with the results.
+- **Follow-Up:** Confirm TEST-01 execution and record the actual outcome and supporting evidence in test-evidence-tracker.md.
 
 
  ## Release Readiness Confirmations
@@ -45,6 +45,15 @@ This will be used to record the known limitations and what CampusConnect will no
 - [ ] Confirm that student and reviewer permissions work correctly.
 - [ ] Review test results and integration checks.
 - [ ] Document any unfinished work or known defects so the team understands what still needs to be completed. 
+
+## Final Release Limitations — Cycle 2
+
+The CampusConnect CI workflow successfully executed four automated tests. However, successful CI execution does not independently establish complete application correctness, integration readiness, or security.
+
+Additional automated quality and security checks were deferred due to project time constraints. Remaining risks, unresolved defects, and incomplete requirement verification must be reviewed before final release approval.
+
+Any accepted release limitations must be documented alongside the final residual risk acceptance decision in `risk-register.md`.
+
 
 ## Related Risks 
 
